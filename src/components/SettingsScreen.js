@@ -17,7 +17,7 @@ import Constants from 'expo-constants';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-const FALLBACK_PACKAGE = 'com.anotech.wordwonders';
+const FALLBACK_PACKAGE = 'com.anotech.wordconnectpuzzle';
 const PRIVACY_POLICY_URL = 'https://bk.anotechdigital.com/wordconnectpuzzle/privacy.html';
 const TERMS_URL = 'https://bk.anotechdigital.com/wordconnectpuzzle/termsandservices.html';
 const DEVELOPER_URL = 'https://anotechdigital.com/pricing';
